@@ -11,6 +11,13 @@ class ProfileTests(unittest.TestCase):
         self.assertIn("<h1>Krishnendu Purohit</h1>", html)
         self.assertEqual(html.count("<a href="), 7)
 
+    def test_project_names_are_separate_headings(self) -> None:
+        # A single newline inside a paragraph collapses to a space on GitHub.
+        html = render(PROFILE)
+        self.assertEqual(html.count("<h3><a href="), 4)
+        self.assertEqual(html.count("</a></h3>\n<p>"), 4)
+        self.assertIn("<h2>Contact</h2>", html)
+
     def test_wrong_owner_and_missing_contact(self) -> None:
         for field in ["Deftsalt-debug/", "mailto:"]:
             with self.subTest(field=field), self.assertRaises(ValueError):
