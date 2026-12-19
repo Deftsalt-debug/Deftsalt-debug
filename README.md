@@ -1,14 +1,19 @@
 # Krishnendu Purohit
 
-I’m a computer science student at MIT Manipal. I write Python and Java, and I’m interested in how systems and compilers affect performance.
+I study computer science at MIT Manipal. I work mostly in Python and Java, and I’m interested in how compilers and systems shape the performance of everyday software.
 
 ## Projects
 
-| Project | What you can do with it |
-| --- | --- |
-| [Campus Loops](https://github.com/Deftsalt-debug/campus-loops) | Plan a walk around MIT Manipal within a time and spending budget, then follow it with a return timer. |
-| [TaskTracker](https://github.com/Deftsalt-debug/TaskTracker) | Move tasks across a Kanban board and record Pomodoro sessions against them. |
-| [Challan Jaanch](https://github.com/Deftsalt-debug/challan-jaanch) | Compare eChallan evidence and check a suspicious payment message in English or Hindi. |
-| [Support Triage Environment](https://github.com/Deftsalt-debug/Openenv_Support_ticket-sim) | Evaluate an agent on synthetic support tickets with known answers. |
+**[Campus Loops](https://github.com/Deftsalt-debug/campus-loops)**
+Plan a walk around MIT Manipal between classes. The route planner uses Dijkstra’s algorithm and a time budget to leave room for the walk back.
+
+**[TaskTracker](https://github.com/Deftsalt-debug/TaskTracker)**
+Pick a card on a Kanban board and start a Pomodoro session. The timer remembers its deadline across reloads and records completed sessions against the task.
+
+**[Challan Jaanch](https://github.com/Deftsalt-debug/challan-jaanch)**
+Compare eChallan evidence or check a suspicious payment message in English or Hindi. The built-in examples work without an API key.
+
+**[Support Triage Environment](https://github.com/Deftsalt-debug/Openenv_Support_ticket-sim)**
+Test an agent on synthetic support tickets. A seeded episode lets you compare how two agents prioritize, route and answer the same queue.
 
 [LinkedIn](https://linkedin.com/in/krishpurohit) · [Email](mailto:kp0301@outlook.com) · [Instagram](https://instagram.com/deft_salt)
