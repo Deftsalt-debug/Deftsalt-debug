@@ -7,3 +7,5 @@ At `425c479` this repository contained one file. GitHub uses it as the public pr
 - There is no app, private data store or runtime to optimize. Keep the page usable without trackers, badges, network-dependent tests or client scripts. No license file was present.
 
 First replace the table with short project notes. Keep every project and contact. Then build a local HTML preview and check the rendered links against the intended destinations in CI. GitHub controls the actual profile rendering. A successful preview cannot prove that an external account remains available.
+
+Run `python -m pip install -r requirements-dev.txt` in a virtual environment, then `make verify`. Open `build/index.html` locally. Nothing is deployed.
