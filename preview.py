@@ -18,7 +18,8 @@ CONTACTS = {
 
 def render(markdown: str) -> str:
     parser = MarkdownIt("commonmark", {"html": False})
-    tokens = parser.parse(markdown)
+    env: dict[str, object] = {}
+    tokens = parser.parse(markdown, env)
     if sum(token.type == "heading_open" and token.tag == "h1" for token in tokens) != 1:
         raise ValueError("Expected one profile title")
     links = []
@@ -35,7 +36,7 @@ def render(markdown: str) -> str:
         raise ValueError(
             "Check for missing, duplicate or unexpected project and contact URLs"
         )
-    return str(parser.render(markdown))
+    return str(parser.renderer.render(tokens, parser.options, env))
 
 
 if __name__ == "__main__":
